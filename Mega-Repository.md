@@ -44,6 +44,6 @@ Step 5 ➡️ Click the green Create button at the bottom right of the popup win
 - Don't worry about the same mod being added by multiple repositories, the program detects the latest version and uses only that one.
 - The process is automatic and takes about a minute or two to add the repository. When completed, it will tell you in the issue tab it creates if there was an error or it completed without problems.
 
-## Final Thoughts
+# Final Thoughts
 
 If you have any issues with this program, please feel free to reach out to me. This GitHub is 100% free to use, I wrote it for a friend who recently passed away in April and will be maintaining it in her honor even though I haven't played the game in many, many years.
